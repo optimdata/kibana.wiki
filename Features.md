@@ -7,7 +7,7 @@
 | Fixed Legend Size       |   V   |   V   | 4.1-fixed_size_legend            | 4.3-fixed_size_legend            |
 | Custom Label            |   V   |   V   | 4.1-custom_labels                | 4.3-custom_labels                |
 | Configurable Logo       |   V   |       | 4.1-custom_logo                  |                                  |
-| Embedded Time Filter    |   V   |       | 4.1-embedded_time_filter         |                                  |
+| Embedded Time Filter    |   V   |   V   | 4.1-embedded_time_filter         | 4.3-embedded_time_filter         |
 | Secondary Y Axis        |       |       |                                  |                                  |
 | Vertical Filters        |       |       |                                  |                                  |
 | Visualization Template  |       |       |                                  |                                  |
