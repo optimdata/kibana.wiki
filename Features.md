@@ -11,7 +11,7 @@
 | Secondary Y Axis        |       |       |                                  |                                  |
 | Vertical Filters        |       |       |                                  |                                  |
 | Visualization Template  |       |       |                                  |                                  |
-| Overrided Title         |   V   |       | 4.1-override_visualization_title |                                  |
+| Overrided Title         |   V   |       | 4.1-override_visualization_title | 4.3-override_visualization_title |
 | Humanize Field/Result   |       |       |                                  |                                  |
 | Read-Only Dashboards    |       |       |                                  |                                  |
 | Custom AppName          |   V   |       | 4.1-custom_appname               |                                  |
