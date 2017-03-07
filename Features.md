@@ -16,3 +16,4 @@
 | Humanize Field/Result   |       |                                  |
 | Read-Only Dashboards    |       |                                  |
 | Custom AppName          |   V   | 4.3-custom_appname               | canceled
+| Search Bar embeded          |   V   |                | TODO
