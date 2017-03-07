@@ -5,14 +5,14 @@
 |                         |**4.3**| **4.3**                          |**5.2**
 | Scripted Metrics        |   V   | 4.3-scripted_metrics             | plugin extended metrics [here](https://github.com/ommsolutions/kibana_ext_metrics_vis)
 | Fixed Legend Size       |   V   | 4.3-fixed_size_legend            | NATIVE !!! YOUHOU
-| Custom Label            |   V   | 4.3-custom_labels                | TODO (cannot change visualization title in new version)
+| Custom Label            |   V   | 4.3-custom_labels                | NATIVE
 | Numeral js ++           |   V   | 4.3-numeraljs++                  | todo
 | Configurable Logo       |   V   | 4.3-custom_logo                  | todo
 | Embedded Time Filter    |   V   | 4.3-embedded_time_filter         | plugin time plugin [here](https://github.com/nreese/kibana-time-plugin)
 | Secondary Y Axis        |       |                                  |
 | Vertical Filters        |       |                                  |
 | Visualization Template  |       |                                  |
-| Overrided Title         |   V   | 4.3-override_visualization_title | native (to test)
+| Overrided Title         |   V   | 4.3-override_visualization_title | TODO (cannot change visualization title in new version)
 | Humanize Field/Result   |       |                                  |
 | Read-Only Dashboards    |       |                                  |
 | Custom AppName          |   V   | 4.3-custom_appname               | canceled
