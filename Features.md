@@ -7,7 +7,7 @@
 | Fixed Legend Size       |   V   | 4.3-fixed_size_legend            | NATIVE !!! YOUHOU
 | Custom Label            |   V   | 4.3-custom_labels                | NATIVE
 | Numeral js ++           |   V   | 4.3-numeraljs++                  | todo
-| Configurable Logo       |   V   | 4.3-custom_logo                  | todo
+| Configurable Logo       |   V   | 4.3-custom_logo                  | 5.2-remove-kibana-loading-animations
 | Embedded Time Filter    |   V   | 4.3-embedded_time_filter         | plugin time plugin [here](https://github.com/nreese/kibana-time-plugin)
 | Secondary Y Axis        |       |                                  |
 | Vertical Filters        |       |                                  |
