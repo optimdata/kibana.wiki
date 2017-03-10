@@ -12,7 +12,7 @@
 | Secondary Y Axis        |       |                                  |
 | Vertical Filters        |       |                                  |
 | Visualization Template  |       |                                  |
-| Overrided Title         |   V   | 4.3-override_visualization_title | TODO (cannot change visualization title in new version)
+| Overrided Title         |   V   | 4.3-override_visualization_title | 5.2-override_visualization_title
 | Humanize Field/Result   |       |                                  |
 | Read-Only Dashboards    |       |                                  |
 | Custom AppName          |   V   | 4.3-custom_appname               | canceled
