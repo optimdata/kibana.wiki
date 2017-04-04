@@ -1,7 +1,7 @@
 **Upcoming features and branches**
 
 | Feature                 |Version| Branch                           | 5.2 Migration |
-| ----------------------- |:-----:|:-----:|:-------------------------------:|:----:|
+| ----------------------- |:-----:|:-----:|:-------------------------------:|
 |                         |**4.3**| **4.3**                          |**5.2**
 | Scripted Metrics        |   V   | 4.3-scripted_metrics             | plugin extended metrics [here](https://github.com/ommsolutions/kibana_ext_metrics_vis)
 | Fixed Legend Size       |   V   | 4.3-fixed_size_legend            | NATIVE !!! YOUHOU
